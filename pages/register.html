@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>register</title>
+    <link rel="stylesheet" href="../style/register.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="nav-logo">
+            <img src="../image/Logo.png" alt="logo-videobelajar">
+        </div>
+        <div class="nav-icon">
+            <img src="../image/Material-Icon.png" alt="icon">
+        </div>
+
+
+
+    </header>
+
+    <main>
+        <div class="card-container">
+            <div class="card-header">
+                <h3>Masuk ke akun</h3>
+                <p>Yuk,lanjutin belajarmu di videobelajar</p>
+            </div>
+
+            <form action="#">
+                <div class="form-wrapper">
+                    <div class="form-child-wrapper">
+                        <div class="form-group-wrap">
+                            <div class="form-group">
+                                <label for="nama lengkap">Nama Lengkap <span>*</span></label>
+                                <input type="text" name="nama-lengkap" id="nama-lengkap" placeholder="Nama Lengkap">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">E-mail <span>*</span></label>
+                                <input type="email" name="email" id="email" placeholder="babymonster@gmail.com">
+                            </div>
+                            <div class="form-group-wrap">
+                                <div class="form-group">
+                                    <label for="gender"> Jenis kelamin <span>*</span></label>
+                                    <select name="gender" id="gender">
+                                        <option value="Laki-laki">Laki-laki</option>
+                                        <option value="Perempuan">Perempuan</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="form-group-wrap phone-wrap">
+                            <div class="form-group">
+                                <label for="phone">No.Hp <span>*</span></label>
+                                <div class="full-wrap">
+                                    <div class="half-wrap">
+                                        <div class="flag-icon">
+                                            <img src="../image/Indonesia-icon.png" alt="indonesia-icon">
+                                        </div>
+                                        <div class="phone-code">
+                                            <select name="country-phn" id="country-phn">
+                                                <option value="indonesia">+62</option>
+                                                <option value="afghanistan">+93</option>
+                                                <option value="Aland Islands ">+358</option>
+                                                <option value="Albania"> +355</option>
+
+                                            </select>
+                                        </div>
+                                    </div>
+
+                                    <div class="phone-number">
+                                        <input type="number" name="number" id="number">
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                        <div class="form-group-wrap">
+                            <div class="form-group">
+                                <label for="Kata sandi">Kata sandi <span>*</span></label>
+                                <input type="password" name="kata sandi" id="kata sandi" placeholder="Kata sandi">
+                            </div>
+
+                            <img src="../image/eye-off-icon.png" alt="eye-off-icon">
+
+                        </div>
+                        <div class="form-group-wrap">
+                            <div class="form-group">
+                                <label for="konfirmasi kata sandi">Konfirmasi Kata Sandi <span>*</span></label>
+                                <input type="password" name="kata sandi" id="katasandi" placeholder="Kata sandi">
+                            </div>
+
+                            <img src="../image/eye-off-icon.png" alt="eye-off-icon">
+                            <a class="forget-password" href="#">Lupa Password?</a>
+                        </div>
+                    </div>
+
+                    <div class="btn-wrapper">
+                        <button class="btn-primary" type="submit">Masuk</button>
+                        <button class="btn-secondary" type="button"> <a href=""> Daftar</a></button>
+                    </div>
+
+                </div>
+
+                <div class="divider">
+                    <span>atau</span>
+                </div>
+
+
+
+                <div class="btn-google-wrap">
+                    <img src="../image/google-icon.png" alt="google-icon">
+                    <button class="btn-google" type="button">Masuk dengan Google</button>
+                </div>
+
+            </form>
+        </div>
+
+
+
+
+    </main>
+
+
+
+
+</body>
+
+</html>
